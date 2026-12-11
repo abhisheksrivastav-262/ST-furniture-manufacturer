@@ -25,21 +25,39 @@ const projects = [
   {file:'bedroom-neutral.jpg',title:'Layers of comfort',category:'bedroom',label:'BEDROOM'},
   {file:'living-room-ivory.jpg',title:'Understated, and entirely yours',category:'living',label:'LIVING'},
   {file:'bedroom-classic.jpg',title:'A bedroom with character',category:'bedroom',label:'BEDROOM'},
+  {file:'sofa-01.jpeg',title:'Custom charcoal L-shaped sofa set',category:'sofa',label:'CUSTOM SOFA'},
+  {file:'sofa-02.jpeg',title:'Blue velvet sectional sofa',category:'sofa',label:'CUSTOM SOFA'},
+  {file:'sofa-03.jpeg',title:'Taupe channel-tufted sectional sofa',category:'sofa',label:'CUSTOM SOFA'},
+  {file:'sofa-04.jpeg',title:'White upholstered corner seating',category:'sofa',label:'CUSTOM SOFA'},
+  {file:'sofa-05.jpeg',title:'Hand-finished sectional sofa set',category:'sofa',label:'CUSTOM SOFA'},
+  {file:'sofa-06.jpeg',title:'Tan sofa set with matching chaise',category:'sofa',label:'CUSTOM SOFA'},
+  {file:'sofa-07.jpeg',title:'Classic gold-accent sofa set',category:'sofa',label:'CUSTOM SOFA'},
+  {file:'sofa-08.jpeg',title:'Modern olive-green sectional sofa',category:'sofa',label:'CUSTOM SOFA'},
+  {file:'sofa-09.jpeg',title:'Blue modular corner sofa',category:'sofa',label:'CUSTOM SOFA'},
+  {file:'sofa-10.jpeg',title:'Blue and white corner sofa set',category:'sofa',label:'CUSTOM SOFA'},
+  {file:'sofa-11.jpeg',title:'Pastel pink and grey sofa set',category:'sofa',label:'CUSTOM SOFA'},
+  {file:'sofa-12.jpeg',title:'Teal custom L-shaped sofa',category:'sofa',label:'CUSTOM SOFA'},
+  {file:'sofa-13.jpeg',title:'Blue upholstered sofa',category:'sofa',label:'CUSTOM SOFA'},
+  {file:'sofa-14.jpeg',title:'Cream corner sofa set',category:'sofa',label:'CUSTOM SOFA'},
+  {file:'sofa-15.jpeg',title:'Grey sectional sofa with ottomans',category:'sofa',label:'CUSTOM SOFA'},
+  {file:'sofa-16.jpeg',title:'Light blue custom sofa',category:'sofa',label:'CUSTOM SOFA'},
+  {file:'bed-01.jpeg',title:'Upholstered bed with padded headboard',category:'bedroom',label:'CUSTOM BED'},
+  {file:'bed-02.jpeg',title:'Pink upholstered bed',category:'bedroom',label:'CUSTOM BED'},
+  {file:'bed-03.jpeg',title:'White bed frame with cushioned headboard',category:'bedroom',label:'CUSTOM BED'},
+  {file:'bed-04.jpeg',title:'Custom bed with upholstered headboard',category:'bedroom',label:'CUSTOM BED'},
+  {file:'bed-05.jpeg',title:'Cream upholstered bed',category:'bedroom',label:'CUSTOM BED'},
+  {file:'bed-06.jpeg',title:'Upholstered bed with padded headboard',category:'bedroom',label:'CUSTOM BED'},
+  {file:'bed-07.jpeg',title:'Green upholstered bed frame',category:'bedroom',label:'CUSTOM BED'},
+  {file:'bed-08.jpeg',title:'Custom upholstered bed frame',category:'bedroom',label:'CUSTOM BED'},
+  {file:'dining-01.jpeg',title:'Dining showroom with table and chairs',category:'tables',label:'DINING TABLE'},
+  {file:'dining-02.jpeg',title:'Pink upholstered dining chairs and white table',category:'tables',label:'DINING TABLE'},
+  {file:'dining-03.jpeg',title:'Blue upholstered dining set',category:'tables',label:'DINING TABLE'},
+  {file:'dining-04.jpeg',title:'Classic dining set with upholstered chairs',category:'tables',label:'DINING TABLE'},
+  {file:'dining-05.jpeg',title:'Wood dining table with cream chairs',category:'tables',label:'DINING TABLE'},
+  {file:'dining-06.jpeg',title:'Dining set with patterned chairs',category:'tables',label:'DINING TABLE'},
 ];
-const workVideos = [
-  {file:'wardrobe-design.mp4',poster:'wardrobe-design.jpg',title:'Wardrobe and media wall',label:'WARDROBE · BEDROOM WOODWORK',description:'A walkthrough of a custom wardrobe and bedroom wall finish.',service:'wardrobe',duration:'00:26'},
-  {file:'work-video-02.mp4',poster:'work-video-02.jpg',title:'Curved reception counter',label:'CUSTOM RECEPTION COUNTER',description:'A close look at a curved counter and its stone finish.',service:'living',duration:'00:26'},
-  {file:'work-video-03.mp4',poster:'work-video-03.jpg',title:'Hotel bedroom woodwork',label:'GUEST ROOM · HEADBOARD & BEDSIDE FINISH',description:'A finished guest room with coordinated wall, headboard and bedside details.',service:'bedroom',duration:'00:58'},
-  {file:'work-video-04.mp4',poster:'work-video-04.jpg',title:'Arched partition detail',label:'ARCHED PARTITION · FEATURE WALL',description:'An on-site view of a decorative arched partition and feature wall.',service:'tv',duration:'00:19'},
-  {file:'work-video-06.mp4',poster:'work-video-06.jpg',title:'Guest bedroom finishing',label:'BEDROOM · CUSTOM INTERIOR DETAILS',description:'A bedroom walkthrough showing wall finishes, storage and furniture details.',service:'bedroom',duration:'00:33'},
-];
-
 const menuToggle = document.querySelector('.menu-toggle');
 const nav = document.querySelector('#site-nav');
-const floatActions = document.createElement('div');
-floatActions.className = 'float-actions';
-floatActions.innerHTML = `<a class="float-button float-whatsapp" href="https://wa.me/919164666608" target="_blank" rel="noreferrer" aria-label="Chat with Tuki Interior on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3.2A12.5 12.5 0 0 0 5.2 22l-1.7 6.3 6.5-1.7A12.5 12.5 0 1 0 16 3.2Z"/><path d="M12.3 10.2c-.3-.7-.7-.7-1-.7h-.8c-.3 0-.8.1-1.2.6-.4.4-1.5 1.5-1.5 3.6s1.5 4.1 1.7 4.4c.2.3 2.9 4.6 7.1 6.2 3.5 1.4 4.2 1.1 5 .9.8-.1 2.5-1 2.9-2 .4-1 .4-1.8.3-2-.1-.2-.4-.3-.8-.5l-2.8-1.3c-.4-.2-.7-.3-1 .2-.3.4-1.1 1.3-1.4 1.6-.3.3-.5.3-1 .1-.4-.2-1.8-.7-3.4-2.1-1.3-1.1-2.1-2.5-2.4-2.9-.2-.4 0-.6.2-.8.2-.2.4-.5.7-.8.2-.3.3-.4.4-.7.1-.3 0-.5 0-.7l-1.2-3.1Z"/></svg><span>WhatsApp</span></a><a class="float-button float-call" href="tel:+919164666608" aria-label="Call Tuki Interior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.2 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.35 1.9.69 2.8a2 2 0 0 1-.45 2.11L8.08 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.84.57 2.8.69A2 2 0 0 1 22 16.92Z"/></svg><span>Call</span></a>`;
-document.body.append(floatActions);
 if (menuToggle && nav) {
   menuToggle.addEventListener('click', () => {
     const expanded = menuToggle.getAttribute('aria-expanded') === 'true';
@@ -60,12 +78,17 @@ if (menuToggle && nav) {
     if (linkPath === currentPath) link.setAttribute('aria-current', 'page');
   });
 }
+const floatActions = document.createElement('div');
+floatActions.className = 'float-actions';
+floatActions.innerHTML = `<a class="float-button float-whatsapp" href="https://wa.me/919553707786" target="_blank" rel="noreferrer" aria-label="Chat with ST furniture manufacturer on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3.2A12.5 12.5 0 0 0 5.2 22l-1.7 6.3 6.5-1.7A12.5 12.5 0 1 0 16 3.2Z"/><path d="M12.3 10.2c-.3-.7-.7-.7-1-.7h-.8c-.3 0-.8.1-1.2.6-.4.4-1.5 1.5-1.5 3.6s1.5 4.1 1.7 4.4c.2.3 2.9 4.6 7.1 6.2 3.5 1.4 4.2 1.1 5 .9.8-.1 2.5-1 2.9-2 .4-1 .4-1.8.3-2-.1-.2-.4-.3-.8-.5l-2.8-1.3c-.4-.2-.7-.3-1 .2-.3.4-1.1 1.3-1.4 1.6-.3.3-.5.3-1 .1-.4-.2-1.8-.7-3.4-2.1-1.3-1.1-2.1-2.5-2.4-2.9-.2-.4 0-.6.2-.8.2-.2.4-.5.7-.8.2-.3.3-.4.4-.7.1-.3 0-.5 0-.7l-1.2-3.1Z"/></svg><span>WhatsApp</span></a><a class="float-button float-call" href="tel:+919553707786" aria-label="Call ST furniture manufacturer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.2 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.35 1.9.69 2.8a2 2 0 0 1-.45 2.11L8.08 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.84.57 2.8.69A2 2 0 0 1 22 16.92Z"/></svg><span>Call</span></a>`;
+document.body.append(floatActions);
+
 
 const gallery = document.querySelector('#gallery');
 const lightbox = document.querySelector('#lightbox');
 let current = 0;
 const currentSection = location.pathname.split('/').pop().replace('.html', '');
-const pageService = currentSection === 'kitchen' ? 'kitchen' : currentSection === 'bedroom' ? 'bedroom' : currentSection === 'living-room' ? 'living' : 'living';
+const pageService = currentSection === 'kitchen' ? 'kitchen' : currentSection === 'bedroom' ? 'bedroom' : currentSection === 'sofa' || currentSection === '' ? 'sofa' : currentSection === 'living-room' ? 'living' : 'living';
 function enquiryHref(title, service = pageService) {
   return `/contact.html?project=${encodeURIComponent(title)}&service=${encodeURIComponent(service)}`;
 }
@@ -77,7 +100,7 @@ document.querySelectorAll('a.service-card').forEach(link => {
   detail.href = link.href;
   detail.innerHTML = link.innerHTML;
   const title = detail.querySelector('h2')?.textContent.replace('↗', '').trim() || 'this interior design';
-  const category = link.pathname.includes('kitchen') ? 'kitchen' : link.pathname.includes('bedroom') ? 'bedroom' : 'living';
+  const category = link.pathname.includes('kitchen') ? 'kitchen' : link.pathname.includes('bedroom') ? 'bedroom' : link.pathname.includes('sofa') ? 'sofa' : 'living';
   const ask = document.createElement('a');
   ask.className = 'project-enquiry';
   ask.href = enquiryHref(title, category);
@@ -153,102 +176,12 @@ if (lightbox) {
   });
 }
 
-function buildProjectVideo(item, index, preload = 'none') {
-  const video = document.createElement('video');
-  video.controls = true;
-  video.playsInline = true;
-  video.preload = preload;
-  video.poster = `/images/video-posters/${item.poster}`;
-  video.setAttribute('aria-label', `${item.title} video with audio`);
-  video.innerHTML = `<source src="/videos/${item.file}" type="video/mp4">Your browser does not support MP4 video.`;
-  return video;
-}
-
-const homeVideoCarousel = document.querySelector('#home-video-carousel');
-if (homeVideoCarousel) {
-  const stage = document.createElement('div');
-  stage.className = 'carousel-stage';
-  stage.tabIndex = 0;
-  stage.setAttribute('aria-label', 'Use left and right arrow keys to change video');
-  const slides = workVideos.map((item, index) => {
-    const slide = document.createElement('figure');
-    slide.className = 'video-frame carousel-slide';
-    slide.hidden = index !== 0;
-    const video = buildProjectVideo(item, index, index === 0 ? 'metadata' : 'none');
-    const caption = document.createElement('figcaption');
-    caption.textContent = `${String(index + 1).padStart(2, '0')} / ${String(workVideos.length).padStart(2, '0')}  ·  ${item.label}  ·  ${item.duration}`;
-    slide.append(video, caption);
-    stage.append(slide);
-    return slide;
-  });
-  const controls = document.createElement('div');
-  controls.className = 'carousel-controls';
-  controls.innerHTML = '<button class="carousel-arrow carousel-prev" type="button" aria-label="Previous video">←</button><div class="carousel-dots" role="group" aria-label="Choose project video"></div><span class="carousel-count" aria-live="polite">01 / 05</span><button class="carousel-arrow carousel-next" type="button" aria-label="Next video">→</button>';
-  const dots = controls.querySelector('.carousel-dots');
-  const dotButtons = workVideos.map((item, index) => {
-    const dot = document.createElement('button');
-    dot.type = 'button';
-    dot.className = 'carousel-dot';
-    dot.setAttribute('aria-label', `Play ${item.title} video`);
-    dot.setAttribute('aria-pressed', String(index === 0));
-    dot.addEventListener('click', () => showSlide(index));
-    dots.append(dot);
-    return dot;
-  });
-  let activeSlide = 0;
-  function showSlide(index) {
-    activeSlide = (index + slides.length) % slides.length;
-    slides.forEach((slide, slideIndex) => {
-      slide.hidden = slideIndex !== activeSlide;
-      if (slideIndex !== activeSlide) slide.querySelector('video').pause();
-    });
-    dotButtons.forEach((dot, dotIndex) => dot.setAttribute('aria-pressed', String(dotIndex === activeSlide)));
-    controls.querySelector('.carousel-count').textContent = `${String(activeSlide + 1).padStart(2, '0')} / ${String(slides.length).padStart(2, '0')}`;
-  }
-  controls.querySelector('.carousel-prev').addEventListener('click', () => showSlide(activeSlide - 1));
-  controls.querySelector('.carousel-next').addEventListener('click', () => showSlide(activeSlide + 1));
-  stage.addEventListener('keydown', event => {
-    if (event.target.closest('video')) return;
-    if (event.key === 'ArrowLeft') showSlide(activeSlide - 1);
-    if (event.key === 'ArrowRight') showSlide(activeSlide + 1);
-  });
-  let touchStart = null;
-  stage.addEventListener('touchstart', event => { touchStart = event.changedTouches[0].clientX; }, {passive:true});
-  stage.addEventListener('touchend', event => {
-    if (touchStart === null) return;
-    const delta = event.changedTouches[0].clientX - touchStart;
-    if (Math.abs(delta) > 45) showSlide(activeSlide + (delta < 0 ? 1 : -1));
-    touchStart = null;
-  }, {passive:true});
-  homeVideoCarousel.append(stage, controls);
-}
-
-const videoGallery = document.querySelector('#video-gallery-grid');
-if (videoGallery) {
-  workVideos.forEach((item, index) => {
-    const card = document.createElement('article');
-    card.className = 'video-card';
-    const figure = document.createElement('figure');
-    figure.className = 'video-card-media';
-    figure.append(buildProjectVideo(item, index));
-    const caption = document.createElement('figcaption');
-    caption.innerHTML = `<span>VIDEO ${String(index + 1).padStart(2, '0')} · ${item.label}</span><h3>${item.title}</h3><p>${item.description}</p>`;
-    figure.append(caption);
-    const enquiry = document.createElement('a');
-    enquiry.className = 'project-enquiry';
-    enquiry.href = enquiryHref(item.title, item.service);
-    enquiry.innerHTML = '<span>Enquire about similar work</span><span aria-hidden="true">↗</span>';
-    card.append(figure, enquiry);
-    videoGallery.append(card);
-  });
-}
-
 const enquiryForm = document.querySelector('#enquiry-form');
 if (enquiryForm) {
   const params = new URLSearchParams(location.search);
   const projectName = params.get('project');
   const projectService = params.get('service');
-  const serviceOptions = {kitchen:'Modular kitchen',bedroom:'Bedroom / wardrobe',wardrobe:'Bedroom / wardrobe',tv:'TV panel / living room',living:'TV panel / living room'};
+  const serviceOptions = {sofa:'Custom sofa',kitchen:'Custom dining table',bedroom:'Bedroom / wardrobe',wardrobe:'Bedroom / wardrobe',tv:'TV panel / living room',living:'TV panel / living room'};
   const serviceSelect = enquiryForm.querySelector('[name="service"]');
   if (serviceSelect && serviceOptions[projectService]) serviceSelect.value = serviceOptions[projectService];
   if (projectName) {
@@ -259,7 +192,7 @@ if (enquiryForm) {
     event.preventDefault();
     if (!enquiryForm.reportValidity()) return;
     const data = new FormData(enquiryForm);
-    const message = `Hello Tuki Interior, my name is ${data.get('name')}.\nPhone: ${data.get('phone')}\nService: ${data.get('service')}\nMessage: ${data.get('message') || 'I would like to discuss my project.'}`;
-    window.open(`https://wa.me/919164666608?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
+    const message = `Hello ST furniture manufacturer, my name is ${data.get('name')}.\nPhone: ${data.get('phone')}\nService: ${data.get('service')}\nMessage: ${data.get('message') || 'I would like to discuss my project.'}`;
+    window.open(`https://wa.me/919553707786?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
   });
 }
